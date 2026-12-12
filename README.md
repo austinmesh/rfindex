@@ -15,7 +15,7 @@ table is generated from the JSON in [`data/mesh_devices/`](data/mesh_devices/)
 on every build, so it always matches the website.
 
 <!-- devices-table:start -->
-96 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
+97 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
 where you will find the full specifications, purchase links, and side-by-side
 comparison, and to the JSON file behind it so you can fix or extend the data.
 Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://www.rfindex.com/mesh/devices).
@@ -43,6 +43,7 @@ Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://ww
 | [Base Station](https://www.rfindex.com/mesh/devices/yeti-wurks-base-station) <br> Yeti Wurks ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/yeti-wurks-base-station.json)) | Relay based on RAK WisBlock in an IP65 enclosure with an N-type connector. | Complete | nRF52 | SX1262 | 22 dBm | 18650 Li-ion | $100.00 - $125.00 |
 | [Base Uno](https://www.rfindex.com/mesh/devices/muzi-works-base-uno) <br> Muzi Works ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/base-uno-muzi.json)) | Dev board with an SMA connector and Qwiic port. | DIY | nRF52 | SX1262 | 20 dBm | External | $25.00 |
 | [Chatter 2](https://www.rfindex.com/mesh/devices/circuitmess-chatter-2) <br> CircuitMess ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/chatter-2-circuitmess.json)) | Module kit with a keypad, acrylic case and piezo buzzer. | DIY | ESP32 | LLCC68 | 22 dBm | LiPo | $149.00 |
+| [EST900](https://www.rfindex.com/mesh/devices/est900) <br> EST900 ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/est900-est900.json)) | Module kit based on the Motorola Talkabout T900 pager with its original keyboard and 120x32 LCD. | Complete, DIY | ESP32-S3 |  |  | Li-ion | $99.00 - $229.00 |
 | [GAT562 30s Kit](https://www.rfindex.com/mesh/devices/mtools-tec-gat562-30s-kit) <br> MTools Tec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/gat562-30s-kit-mtools-tec.json)) | Module kit with a 1.3-inch TFT, built in filter and BME280 sensor. | DIY | nRF52 | SX1262 | 30 dBm | 18650 Li-ion 2500 mAh | $69.99 - $75.99 |
 | [GAT562 30s Mesh Solar Repeater](https://www.rfindex.com/mesh/devices/mtools-tec-gat562-30s-solar-repeater) <br> MTools Tec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/gat562-30s-solar-repeater-mtools-tec.json)) | Relay with IPEX connectors, built in filter and power amplifier. | DIY | nRF52 | SX1262 | 30 dBm | External | $39.99 - $46.99 |
 | [GAT562 Mesh Solar Relay](https://www.rfindex.com/mesh/devices/mtools-tec-gat562-solar-relay) <br> MTools Tec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/gat562-solar-relay-mtools-tec.json)) | Solar node in an IP65 enclosure with a 5W panel and GNSS module. | Complete, Solar | nRF52 | SX1262 | 22 dBm | Li-ion 5200 mAh | $89.99 - $99.99 |

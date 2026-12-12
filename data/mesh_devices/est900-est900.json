@@ -1,0 +1,46 @@
+{
+  "id": "est900",
+  "purchase_urls": [
+    {
+      "supplier": "est900",
+      "url": "https://shop.est900.com/products/est900-replacement-pcb-march-2027-pre-order"
+    },
+    {
+      "supplier": "est900",
+      "url": "https://shop.est900.com/products/est900-complete-conversion-march-2027-pre-order"
+    }
+  ],
+  "price": {
+    "min": 99,
+    "max": 229,
+    "currency": "USD"
+  },
+  "model": "EST900",
+  "specifications": {
+    "lora_frequencies": [],
+    "microcontroller": "ESP32-S3",
+    "power_consumption": "Average",
+    "battery": {
+      "type": "Li-ion"
+    },
+    "antenna": "Not specified by maker",
+    "interfaces": [
+      "USB-C",
+      "UART",
+      "I2C"
+    ]
+  },
+  "manufacturer": "est900",
+  "title": "EST900",
+  "image": "/devices/est900.webp",
+  "features": [
+    "Bluetooth",
+    "WiFi",
+    "Keyboard"
+  ],
+  "category": [
+    "DIY",
+    "Complete"
+  ],
+  "description": "Module kit based on the Motorola Talkabout T900 pager with its original keyboard and 120x32 LCD."
+}
