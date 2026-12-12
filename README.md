@@ -15,7 +15,7 @@ table is generated from the JSON in [`data/mesh_devices/`](data/mesh_devices/)
 on every build, so it always matches the website.
 
 <!-- devices-table:start -->
-96 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
+97 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
 where you will find the full specifications, purchase links, and side-by-side
 comparison, and to the JSON file behind it so you can fix or extend the data.
 Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://www.rfindex.com/mesh/devices).
@@ -81,6 +81,7 @@ Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://ww
 | [Thinknode M4](https://www.rfindex.com/mesh/devices/elecrow-thinknode-m4) <br> Elecrow ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/thinknode-m4-elecrow.json)) | Power bank with a built in radio, wireless charging, and temperature and humidity sensors. | Complete | nRF52 | LR1110 | 22 dBm | 18650 Li-ion 7000 mAh | $69.99 |
 | [Thinknode M5](https://www.rfindex.com/mesh/devices/elecrow-thinknode-m5) <br> Elecrow ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/thinknode-m5-elecrow.json)) | Handheld in an ABS case with a 1.54-inch e-ink display, rotary encoder, and RP-SMA connector. | Complete | ESP32-S3 | SX1262 | 22 dBm | LiPo 1200 mAh | $53.90 - $63.99 |
 | [Thinknode M6](https://www.rfindex.com/mesh/devices/elecrow-thinknode-m6) <br> Elecrow ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/thinknode-m6-elecrow.json)) | Solar node in an IP65 enclosure with a 6W panel and RP-SMA connectors. | Complete, Solar | nRF52 | SX1262 | 22 dBm | 18650 Li-ion 7000 mAh | $79.90 - $89.99 |
+| [ThinkNode M8](https://www.rfindex.com/mesh/devices/elecrow-thinknode-m8) <br> Elecrow ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/thinknode-m8-elecrow.json)) | Watch in a zinc alloy case with a 1.54-inch e-ink display and accelerometer. | Complete | nRF52 | SX1262 |  | LiPo 900 mAh | $53.01 - $58.90 |
 | [Vision Master E213](https://www.rfindex.com/mesh/devices/heltec-vision-master-e213) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/vision-master-e213-heltec.json)) | Dev board with a 2.13-inch e-ink display and IPEX connectors. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $18.90 - $29.90 |
 | [Vision Master E290](https://www.rfindex.com/mesh/devices/heltec-vision-master-e290) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/vision-master-e290-heltec.json)) | Dev board with a 2.9-inch e-ink display and IPEX connectors. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $29.97 - $39.99 |
 | [Vision Master T190](https://www.rfindex.com/mesh/devices/heltec-vision-master-t190) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/vision-master-t190-heltec.json)) | Dev board with a 1.9-inch TFT, optional LoRa module, and IPEX connectors. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $17.90 - $24.97 |
