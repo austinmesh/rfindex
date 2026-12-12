@@ -15,7 +15,7 @@ table is generated from the JSON in [`data/mesh_devices/`](data/mesh_devices/)
 on every build, so it always matches the website.
 
 <!-- devices-table:start -->
-96 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
+97 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
 where you will find the full specifications, purchase links, and side-by-side
 comparison, and to the JSON file behind it so you can fix or extend the data.
 Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://www.rfindex.com/mesh/devices).
@@ -53,6 +53,7 @@ Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://ww
 | [LoRa 32 V3](https://www.rfindex.com/mesh/devices/heltec-lora-32-v3) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/lora-32-v3-heltec.json)) | Dev board with a 0.96-inch OLED and IPEX connector. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $17.99 - $34.99 |
 | [LoRa T3S3](https://www.rfindex.com/mesh/devices/lilygo-lora-t3s3) <br> LilyGo ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/lora-t3s3-lilygo.json)) | Dev board with a 0.96-inch display. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $23.65 - $27.99 |
 | [Mesh Node T096](https://www.rfindex.com/mesh/devices/heltec-mesh-node-t096) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/mesh-node-t096-heltec.json)) | Dev board with a dual-band L1 and L5 GNSS module and IPEX connectors. | DIY | nRF52 | SX1262 | 28 dBm | External | $33.90 - $42.99 |
+| [Mesh Node T1](https://www.rfindex.com/mesh/devices/heltec-mesh-node-t1) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/mesh-node-t1-heltec.json)) | Card in an IP65 enclosure with a 0.96-inch TFT, 9-axis IMU, and buzzer. | Complete | nRF52 | SX1262 | 21 dBm | Li-ion 1850 mAh | $39.90 |
 | [MeshPocket Qi2](https://www.rfindex.com/mesh/devices/heltec-meshpocket-qi2) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/meshpocket-qi2-heltec.json)) | Power bank with a 2.13-inch e-ink display and Qi2 wireless charging. | Complete | nRF52 | SX1262 | 22 dBm | LiPo 5000 mAh | $49.99 - $59.99 |
 | [Meshtec B1](https://www.rfindex.com/mesh/devices/meshtech-b1) <br> Meshtech ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/meshtec-b1-meshtech.json)) | Handheld based on RAK WisMesh B1 in an ABS enclosure with a 1.3-inch OLED and optional SMA connector. | Complete | nRF52 | SX1262 | 22 dBm | LiPo | $60.00 - $75.00 |
 | [MeshTower V2](https://www.rfindex.com/mesh/devices/heltec-meshtower-v2) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/meshtower-v2-heltec.json)) | Solar node in an IP66 aluminum enclosure with a 10W panel and SMA connector. | Complete, Solar | nRF52 | SX1262 | 30 dBm | Li-ion 8400 mAh | $109.00 - $129.00 |
