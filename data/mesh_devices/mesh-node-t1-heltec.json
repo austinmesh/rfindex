@@ -1,0 +1,47 @@
+{
+  "id": "heltec-mesh-node-t1",
+  "purchase_urls": [
+    {
+      "supplier": "heltec",
+      "url": "https://heltec.org/project/mesh-node-t1/"
+    }
+  ],
+  "price": {
+    "min": 39.9,
+    "max": 39.9,
+    "currency": "USD"
+  },
+  "model": "Mesh Node T1",
+  "specifications": {
+    "lora_frequencies": [
+      "868 MHz",
+      "915 MHz"
+    ],
+    "microcontroller": "nRF52",
+    "lora_radio": "SX1262",
+    "max_tx_power_dbm": 21,
+    "power_consumption": "Low",
+    "battery": {
+      "type": "Li-ion",
+      "capacity_mAh": 1850,
+      "estimated_runtime": "More than one week in low-power mode"
+    },
+    "antenna": "Internal",
+    "interfaces": [
+      "USB-C"
+    ]
+  },
+  "manufacturer": "heltec",
+  "title": "Mesh Node T1",
+  "image": "/devices/heltec-mesh-node-t1.webp",
+  "features": [
+    "Bluetooth",
+    "GPS",
+    "Color Display",
+    "Weatherproof"
+  ],
+  "category": [
+    "Complete"
+  ],
+  "description": "Card in an IP65 enclosure with a 0.96-inch TFT, 9-axis IMU, and buzzer."
+}
