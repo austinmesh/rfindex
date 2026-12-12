@@ -15,7 +15,7 @@ table is generated from the JSON in [`data/mesh_devices/`](data/mesh_devices/)
 on every build, so it always matches the website.
 
 <!-- devices-table:start -->
-96 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
+97 devices are listed, 16 of them discontinued (kept for reference, sorted last). Every row links to the device's page on RF Index,
 where you will find the full specifications, purchase links, and side-by-side
 comparison, and to the JSON file behind it so you can fix or extend the data.
 Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://www.rfindex.com/mesh/devices).
@@ -92,6 +92,7 @@ Browse and filter the whole catalog at [www.rfindex.com/mesh/devices](https://ww
 | [Wio Tracker L1 E-Ink](https://www.rfindex.com/mesh/devices/seeedstudio-wio-tracker-l1-e-ink) <br> Seeed Studio ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wio-tracker-l1-e-ink-seeed-studio.json)) | Dev board with a 2.13-inch e-ink display and Grove connector. | DIY | nRF52 | SX1262 | 22 dBm | LiPo | $30.00 - $40.00 |
 | [Wio Tracker L1 Lite](https://www.rfindex.com/mesh/devices/seeedstudio-wio-tracker-l1-lite) <br> Seeed Studio ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wio-tracker-l1-lite-seeed-studio.json)) | Dev board with a Grove connector. | DIY | nRF52 | SX1262 | 22 dBm | LiPo | $20.00 - $30.00 |
 | [Wio Tracker L1 Pro](https://www.rfindex.com/mesh/devices/seeedstudio-wio-tracker-l1-pro) <br> Seeed Studio ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wio-tracker-l1-pro-seeed-studio.json)) | Handheld with a 1.3-inch OLED and 3 dBi antenna. | Complete | nRF52 | SX1262 | 22 dBm | LiPo 2000 mAh | $39.90 - $46.99 |
+| [Wio Tracker L2 Pro](https://www.rfindex.com/mesh/devices/seeedstudio-wio-tracker-l2-pro) <br> Seeed Studio ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wio-tracker-l2-pro-seeed-studio.json)) | Handheld with a 3.2-inch IPS touchscreen, foldable antenna, and speaker. | Complete | ESP32-S3 | SX1262 | 20 dBm | Li-ion 3000 mAh | $69.90 |
 | [Wio-WM1110 Dev Kit](https://www.rfindex.com/mesh/devices/seeedstudio-wio-wm1110-dev-kit) <br> Seeed Studio ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wio-wm1110-dev-kit-seeed-studio.json)) | Dev board based on WM1110 with a temperature and humidity sensor, accelerometer, and Grove connectors. | DIY | nRF52 | LR1110 | 20 dBm | External | $32.00 - $49.00 |
 | [Wireless Paper V1.1](https://www.rfindex.com/mesh/devices/heltec-wireless-paper-v1-1) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wireless-paper-v1-1-heltec.json)) | Dev board with a 2.13-inch e-ink display. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $22.90 - $25.99 |
 | [Wireless Stick Lite V3](https://www.rfindex.com/mesh/devices/heltec-wireless-stick-lite-v3) <br> Heltec ([edit](https://github.com/austinmesh/rfindex/edit/main/data/mesh_devices/wireless-stick-lite-v3-heltec.json)) | Dev board. | DIY | ESP32-S3 | SX1262 | 22 dBm | External | $14.90 - $32.99 |

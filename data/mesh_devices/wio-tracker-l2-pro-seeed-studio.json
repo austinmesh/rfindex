@@ -1,0 +1,52 @@
+{
+  "id": "seeedstudio-wio-tracker-l2-pro",
+  "purchase_urls": [
+    {
+      "supplier": "seeed-studio",
+      "url": "https://www.seeedstudio.com/Wio-Tracker-L2-Pro-for-Meshtastic-p-0000.html?sensecap_affiliate=WMeIXYu&referring_service=link"
+    }
+  ],
+  "price": {
+    "min": 69.9,
+    "max": 69.9,
+    "currency": "USD"
+  },
+  "model": "Wio Tracker L2 Pro",
+  "specifications": {
+    "lora_frequencies": [
+      "868 MHz",
+      "915 MHz"
+    ],
+    "microcontroller": "ESP32-S3",
+    "lora_radio": "SX1262",
+    "max_tx_power_dbm": 20,
+    "power_consumption": "Average",
+    "battery": {
+      "type": "Li-ion",
+      "capacity_mAh": 3000
+    },
+    "antenna": "Foldable external LoRa antenna",
+    "interfaces": [
+      "USB-C",
+      "Grove",
+      "MicroSD",
+      "Microphone",
+      "Speaker"
+    ]
+  },
+  "manufacturer": "seeed-studio",
+  "title": "Wio Tracker L2 Pro",
+  "image": "/devices/wio-tracker-l2-pro.webp",
+  "features": [
+    "Bluetooth",
+    "WiFi",
+    "GPS",
+    "Touchscreen",
+    "Color Display",
+    "Solar Input"
+  ],
+  "category": [
+    "Complete"
+  ],
+  "description": "Handheld with a 3.2-inch IPS touchscreen, foldable antenna, and speaker."
+}
